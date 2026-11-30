@@ -44,11 +44,11 @@
                     "id": 144513571,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-23T22:21:53Z",
+                    "last_commit": "2026-11-30T11:16:09Z",
                     "open_issues": 1318,
                     "owner": "napari",
                     "repo": "napari",
-                    "stars": 2817,
+                    "stars": 2820,
                     "topics": [
                       "napari",
                       "numpy",
@@ -78,10 +78,10 @@
                     "language": "Python",
                     "license": "BSD-3-Clause",
                     "last_commit": "2026-11-26T13:13:10Z",
-                    "open_issues": 1460,
+                    "open_issues": 1445,
                     "owner": "dask",
                     "repo": "dask",
-                    "stars": 13961,
+                    "stars": 13963,
                     "topics": [
                       "dask",
                       "numpy",
@@ -152,7 +152,7 @@
                     "open_issues": 353,
                     "owner": "dib-lab",
                     "repo": "khmer",
-                    "stars": 791,
+                    "stars": 792,
                     "topics": [
                       "bioinformatics",
                       "bloom-filter",
@@ -184,11 +184,11 @@
                     "id": 1301584,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-28T12:04:01Z",
-                    "open_issues": 638,
+                    "last_commit": "2026-11-30T14:28:25Z",
+                    "open_issues": 639,
                     "owner": "mne-tools",
                     "repo": "mne-python",
-                    "stars": 3621,
+                    "stars": 3622,
                     "topics": [
                       "ecog",
                       "eeg",
@@ -260,8 +260,8 @@
                     "id": 791352,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-20T17:51:12Z",
-                    "open_issues": 176,
+                    "last_commit": "2026-11-29T17:41:34Z",
+                    "open_issues": 175,
                     "owner": "nipy",
                     "repo": "nibabel",
                     "stars": 809,
@@ -337,7 +337,7 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-18T16:37:00Z",
-                    "open_issues": 236,
+                    "open_issues": 237,
                     "owner": "brian-team",
                     "repo": "brian2",
                     "stars": 1264,
@@ -373,7 +373,7 @@
                     "open_issues": 140,
                     "owner": "nengo",
                     "repo": "nengo",
-                    "stars": 959,
+                    "stars": 958,
                     "topics": [
                       "nengo",
                       "neural-networks",
@@ -432,7 +432,7 @@
                 "open_issues": 0,
                 "owner": "rasbt",
                 "repo": "pattern_classification",
-                "stars": 4209,
+                "stars": 4210,
                 "topics": [
                   "machine-learning",
                   "machine-learning-algorithms",
@@ -493,7 +493,7 @@
             "open_issues": 51,
             "owner": "jupyter",
             "repo": "jupyter",
-            "stars": 15357,
+            "stars": 15359,
             "topics": []
           },
           "first_seen": "2026-08-28T16:35:57.751Z"
@@ -514,7 +514,7 @@
             "open_issues": 13,
             "owner": "ujjwalkarn",
             "repo": "DataSciencePython",
-            "stars": 5837,
+            "stars": 5839,
             "topics": [
               "data-science",
               "data-scientists",
@@ -540,7 +540,7 @@
             "open_issues": 15,
             "owner": "jrjohansson",
             "repo": "scientific-python-lectures",
-            "stars": 3663,
+            "stars": 3664,
             "topics": []
           },
           "first_seen": "2026-08-28T16:35:57.751Z"
@@ -550,7 +550,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:17:15.453Z",
+    "last_updated": "2026-11-30T15:17:30.151Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome scientific Python resources",
@@ -562,7 +562,7 @@
       "open_issues": 9,
       "owner": "rossant",
       "repo": "awesome-scientific-python",
-      "stars": 364,
+      "stars": 365,
       "topics": [
         "awesome",
         "awesome-list",
