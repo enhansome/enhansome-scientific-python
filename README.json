@@ -48,7 +48,7 @@
                     "open_issues": 1322,
                     "owner": "napari",
                     "repo": "napari",
-                    "stars": 2821,
+                    "stars": 2823,
                     "topics": [
                       "napari",
                       "numpy",
@@ -78,7 +78,7 @@
                     "language": "Python",
                     "license": "BSD-3-Clause",
                     "last_commit": "2026-12-01T01:23:31Z",
-                    "open_issues": 1445,
+                    "open_issues": 1446,
                     "owner": "dask",
                     "repo": "dask",
                     "stars": 13967,
@@ -152,7 +152,7 @@
                     "open_issues": 353,
                     "owner": "dib-lab",
                     "repo": "khmer",
-                    "stars": 792,
+                    "stars": 793,
                     "topics": [
                       "bioinformatics",
                       "bloom-filter",
@@ -184,11 +184,11 @@
                     "id": 1301584,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-12-01T19:53:14Z",
-                    "open_issues": 626,
+                    "last_commit": "2026-12-02T21:30:41Z",
+                    "open_issues": 624,
                     "owner": "mne-tools",
                     "repo": "mne-python",
-                    "stars": 3622,
+                    "stars": 3624,
                     "topics": [
                       "ecog",
                       "eeg",
@@ -218,8 +218,8 @@
                     "id": 505209,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-12-01T22:07:29Z",
-                    "open_issues": 128,
+                    "last_commit": "2026-12-02T20:32:34Z",
+                    "open_issues": 129,
                     "owner": "dipy",
                     "repo": "dipy",
                     "stars": 854,
@@ -340,7 +340,7 @@
                     "open_issues": 242,
                     "owner": "brian-team",
                     "repo": "brian2",
-                    "stars": 1265,
+                    "stars": 1266,
                     "topics": [
                       "biological-simulations",
                       "brian",
@@ -373,7 +373,7 @@
                     "open_issues": 140,
                     "owner": "nengo",
                     "repo": "nengo",
-                    "stars": 959,
+                    "stars": 960,
                     "topics": [
                       "nengo",
                       "neural-networks",
@@ -457,7 +457,7 @@
                 "open_issues": 42,
                 "owner": "faroit",
                 "repo": "awesome-python-scientific-audio",
-                "stars": 1724,
+                "stars": 1726,
                 "topics": [
                   "audio",
                   "awesome-list",
@@ -493,7 +493,7 @@
             "open_issues": 51,
             "owner": "jupyter",
             "repo": "jupyter",
-            "stars": 15362,
+            "stars": 15364,
             "topics": []
           },
           "first_seen": "2026-08-28T16:35:57.751Z"
@@ -514,7 +514,7 @@
             "open_issues": 13,
             "owner": "ujjwalkarn",
             "repo": "DataSciencePython",
-            "stars": 5839,
+            "stars": 5838,
             "topics": [
               "data-science",
               "data-scientists",
@@ -540,7 +540,7 @@
             "open_issues": 15,
             "owner": "jrjohansson",
             "repo": "scientific-python-lectures",
-            "stars": 3665,
+            "stars": 3666,
             "topics": []
           },
           "first_seen": "2026-08-28T16:35:57.751Z"
@@ -550,7 +550,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:32:29.959Z",
+    "last_updated": "2026-12-03T03:43:46.672Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome scientific Python resources",
